@@ -141,4 +141,4 @@ Desktop and mobile screenshots are in [`screenshots/`](screenshots/).
 
 ## Acknowledgement of AI use
 
-_Declare any AI assistance here and in your reflection, as required by the CIHE academic integrity policy: which tool you used, what it was used for, and how your team reviewed and changed the output._
+AI has been used for research and solve problem related to codes._
