@@ -24,6 +24,13 @@
   --color-purple: #6234b5;
   --color-purple-soft: #efe7ff;
   --color-focus: #f59e0b;
+  --color-on-primary: #ffffff; /* text on primary fills */
+  --color-on-danger: #ffffff;
+  --color-danger-hover: #8f1c13;
+  --color-inverse-bg: #141a26; /* toasts, skip link */
+  --color-inverse-text: #ffffff;
+  --color-skeleton-shine: #f7f8fb;
+  --color-border-strong: #b9c3d6;
 
   /* Typography */
   --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -54,4 +61,40 @@
 
   --container: 1160px;
   --header-height: 64px;
+  color-scheme: light;
+}
+
+/*
+ * Dark theme: the same tokens with dark values. Set by ThemeToggle on <html data-theme="dark">.
+ * Every component reads these variables, so no component CSS changes per theme.
+ * Text colours still meet WCAG AA (4.5:1) against --color-surface.
+ */
+[data-theme='dark'] {
+  --color-bg: #0f1420;
+  --color-surface: #171d2b;
+  --color-surface-muted: #222a3b;
+  --color-border: #2f3a50;
+  --color-text: #e8ecf4;
+  --color-text-muted: #a9b3c6;
+  --color-primary: #7aa2ff;
+  --color-primary-hover: #a3bfff;
+  --color-primary-soft: #1f2c4f;
+  --color-on-primary: #0b1020;
+  --color-danger: #ff8a80;
+  --color-danger-soft: #3b1f1f;
+  --color-on-danger: #1a0b0b;
+  --color-danger-hover: #ffb0a8;
+  --color-success: #6ee7a0;
+  --color-success-soft: #15321f;
+  --color-amber: #f8c16a;
+  --color-amber-soft: #3a2b12;
+  --color-purple: #c4adff;
+  --color-purple-soft: #2b2244;
+  --color-inverse-bg: #e8ecf4;
+  --color-inverse-text: #141a26;
+  --color-skeleton-shine: #2c3549;
+  --color-border-strong: #4a5670;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 6px 20px rgb(0 0 0 / 0.45);
+  color-scheme: dark;
 }

@@ -119,13 +119,13 @@ main:focus {
   top: -100px;
   z-index: 100;
   padding: var(--space-2) var(--space-4);
-  background: var(--color-text);
-  color: #fff;
+  background: var(--color-inverse-bg);
+  color: var(--color-inverse-text);
   border-radius: var(--radius-sm);
 }
 .skip-link:focus {
   top: var(--space-2);
-  color: #fff;
+  color: var(--color-inverse-text);
 }
 
 @media (min-width: 768px) {

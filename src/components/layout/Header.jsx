@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useEnrolments } from '../../context/EnrolmentContext';
+import { ThemeToggle } from '../ui/ThemeToggle';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Home', end: true },
@@ -25,16 +26,19 @@ export function Header() {
           LearnHub
         </Link>
 
-        <button
-          type="button"
-          className="menu-toggle"
-          aria-expanded={menuOpen}
-          aria-controls="primary-nav"
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          <span className="menu-toggle__bars" aria-hidden="true" />
-          <span className="visually-hidden">{menuOpen ? 'Close menu' : 'Open menu'}</span>
-        </button>
+        <div className="site-header__actions">
+          <ThemeToggle />
+          <button
+            type="button"
+            className="menu-toggle"
+            aria-expanded={menuOpen}
+            aria-controls="primary-nav"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span className="menu-toggle__bars" aria-hidden="true" />
+            <span className="visually-hidden">{menuOpen ? 'Close menu' : 'Open menu'}</span>
+          </button>
+        </div>
 
         <nav id="primary-nav" aria-label="Main" className={`nav ${menuOpen ? 'nav--open' : ''}`}>
           <ul className="nav__list">
