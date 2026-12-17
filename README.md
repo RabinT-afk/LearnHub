@@ -4,10 +4,13 @@ LearnHub is a responsive React frontend for an online training platform. Learner
 
 Built for **ICT930 Advanced Web Application Development, Assignment 2** (Problem domain 3: Education / Training Platform).
 
-**Live demo:** `https://<your-site>.netlify.app` ← _replace after deploying_
-**Repository:** `https://github.com/<org>/<repo>` ← _replace_
+| | |
+| --- | --- |
+| **Live demo** | [learnhub-ict930.netlify.app](https://learnhub-ict930.netlify.app) |
+| **Repository** | [github.com/RabinT-afk/LearnHub](https://github.com/RabinT-afk/LearnHub) |
+| **Hosting** | Netlify, auto-deployed on every push to `main` |
 
-**Team:** _Name 1 (ID), Name 2 (ID), Name 3 (ID)_
+**Team:** Rabin [surname] ([student ID]) · [Member 2 name] ([student ID]) · [Member 3 name] ([student ID])
 
 ---
 
@@ -41,11 +44,14 @@ There are no UI or chart libraries. Every component and the progress chart are h
 Requires **Node.js 20+**.
 
 ```bash
-git clone https://github.com/<org>/<repo>.git
-cd learnhub
+git clone https://github.com/RabinT-afk/LearnHub.git
+cd LearnHub
 npm install
 npm run dev          # http://localhost:5173
 ```
+
+> **Windows PowerShell:** if you see *"running scripts is disabled"*, use `npm.cmd install` and `npm.cmd run dev`, or run the commands in Command Prompt.
+
 
 | Script | Purpose |
 | --- | --- |
