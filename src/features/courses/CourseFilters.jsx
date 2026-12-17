@@ -1,10 +1,16 @@
-import { SORT_OPTIONS } from './useCourseFilters';
+
+import { SORT_OPTIONS, DURATION_OPTIONS } from './useCourseFilters';
 
 const LEVELS = ['all', 'Beginner', 'Intermediate', 'Advanced'];
 
 export function CourseFilters({ filters, onChange, categories, onClear, isFiltered }) {
   return (
-    <form className="filters" role="search" aria-label="Filter courses" onSubmit={(e) => e.preventDefault()}>
+    <form
+      className="filters"
+      role="search"
+      aria-label="Filter courses"
+      onSubmit={(e) => e.preventDefault()}
+    >
       <div className="filters__search">
         <label htmlFor="course-search" className="field__label">
           Search
@@ -39,6 +45,24 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
       </div>
 
       <div>
+        <label htmlFor="course-duration" className="field__label">
+          Course duration
+        </label>
+        <select
+          id="course-duration"
+          className="input"
+          value={filters.duration}
+          onChange={(e) => onChange('duration', e.target.value)}
+        >
+          {DURATION_OPTIONS.map((option) => (
+            <option key={option.value} value={option.value}>
+              {option.label}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div>
         <label htmlFor="course-sort" className="field__label">
           Sort by
         </label>
@@ -48,9 +72,9 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
           value={filters.sort}
           onChange={(e) => onChange('sort', e.target.value)}
         >
-          {SORT_OPTIONS.map((o) => (
-            <option key={o.value} value={o.value}>
-              {o.label}
+          {SORT_OPTIONS.map((option) => (
+            <option key={option.value} value={option.value}>
+              {option.label}
             </option>
           ))}
         </select>
@@ -74,7 +98,11 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
       </fieldset>
 
       {isFiltered && (
-        <button type="button" className="link-btn filters__clear" onClick={onClear}>
+        <button
+          type="button"
+          className="link-btn filters__clear"
+          onClick={onClear}
+        >
           Clear filters
         </button>
       )}
