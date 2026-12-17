@@ -1,0 +1,930 @@
+[
+  {
+    "id": "react-fundamentals",
+    "title": "React Fundamentals",
+    "category": "Web Development",
+    "level": "Beginner",
+    "instructor": "Priya Raman",
+    "rating": 4.7,
+    "students": 1240,
+    "durationHours": 3.7,
+    "summary": "Build interactive interfaces with components, props, state and hooks.",
+    "description": "Build interactive interfaces with components, props, state and hooks. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "What React solves",
+      "JSX in depth",
+      "Rendering lists",
+      "useState patterns"
+    ],
+    "featured": true,
+    "modules": [
+      {
+        "id": "react-fundamentals-m1",
+        "title": "Getting started",
+        "lessons": [
+          {
+            "id": "react-fundamentals-l1",
+            "title": "What React solves",
+            "minutes": 25
+          },
+          {
+            "id": "react-fundamentals-l2",
+            "title": "JSX in depth",
+            "minutes": 32
+          },
+          {
+            "id": "react-fundamentals-l3",
+            "title": "Rendering lists",
+            "minutes": 40
+          }
+        ]
+      },
+      {
+        "id": "react-fundamentals-m2",
+        "title": "State & effects",
+        "lessons": [
+          {
+            "id": "react-fundamentals-l4",
+            "title": "useState patterns",
+            "minutes": 22
+          },
+          {
+            "id": "react-fundamentals-l5",
+            "title": "useEffect and cleanup",
+            "minutes": 28
+          },
+          {
+            "id": "react-fundamentals-l6",
+            "title": "Lifting state up",
+            "minutes": 18
+          }
+        ]
+      },
+      {
+        "id": "react-fundamentals-m3",
+        "title": "Project",
+        "lessons": [
+          {
+            "id": "react-fundamentals-l7",
+            "title": "Planning components",
+            "minutes": 25
+          },
+          {
+            "id": "react-fundamentals-l8",
+            "title": "Building a todo app",
+            "minutes": 32
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-javascript",
+    "title": "Advanced JavaScript",
+    "category": "Web Development",
+    "level": "Advanced",
+    "instructor": "Daniel Okafor",
+    "rating": 4.8,
+    "students": 860,
+    "durationHours": 4.0,
+    "summary": "Closures, prototypes, async patterns and the event loop explained properly.",
+    "description": "Closures, prototypes, async patterns and the event loop explained properly. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Scope and closures",
+      "Prototypes and classes",
+      "Modules",
+      "The event loop"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "advanced-javascript-m1",
+        "title": "Language core",
+        "lessons": [
+          {
+            "id": "advanced-javascript-l1",
+            "title": "Scope and closures",
+            "minutes": 32
+          },
+          {
+            "id": "advanced-javascript-l2",
+            "title": "Prototypes and classes",
+            "minutes": 40
+          },
+          {
+            "id": "advanced-javascript-l3",
+            "title": "Modules",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "advanced-javascript-m2",
+        "title": "Async",
+        "lessons": [
+          {
+            "id": "advanced-javascript-l4",
+            "title": "The event loop",
+            "minutes": 28
+          },
+          {
+            "id": "advanced-javascript-l5",
+            "title": "Promises",
+            "minutes": 18
+          },
+          {
+            "id": "advanced-javascript-l6",
+            "title": "async/await and errors",
+            "minutes": 25
+          }
+        ]
+      },
+      {
+        "id": "advanced-javascript-m3",
+        "title": "Performance",
+        "lessons": [
+          {
+            "id": "advanced-javascript-l7",
+            "title": "Memory and garbage collection",
+            "minutes": 32
+          },
+          {
+            "id": "advanced-javascript-l8",
+            "title": "Profiling in DevTools",
+            "minutes": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "accessible-web",
+    "title": "Accessible Web Design",
+    "category": "Design",
+    "level": "Intermediate",
+    "instructor": "Sophie Laurent",
+    "rating": 4.6,
+    "students": 2310,
+    "durationHours": 3.8,
+    "summary": "Design and build interfaces that work for everyone, aligned to WCAG 2.2.",
+    "description": "Design and build interfaces that work for everyone, aligned to WCAG 2.2. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Why accessibility matters",
+      "WCAG 2.2 overview",
+      "Semantic HTML",
+      "Keyboard navigation"
+    ],
+    "featured": true,
+    "modules": [
+      {
+        "id": "accessible-web-m1",
+        "title": "Foundations",
+        "lessons": [
+          {
+            "id": "accessible-web-l1",
+            "title": "Why accessibility matters",
+            "minutes": 40
+          },
+          {
+            "id": "accessible-web-l2",
+            "title": "WCAG 2.2 overview",
+            "minutes": 22
+          },
+          {
+            "id": "accessible-web-l3",
+            "title": "Semantic HTML",
+            "minutes": 28
+          }
+        ]
+      },
+      {
+        "id": "accessible-web-m2",
+        "title": "In practice",
+        "lessons": [
+          {
+            "id": "accessible-web-l4",
+            "title": "Keyboard navigation",
+            "minutes": 18
+          },
+          {
+            "id": "accessible-web-l5",
+            "title": "Colour and contrast",
+            "minutes": 25
+          },
+          {
+            "id": "accessible-web-l6",
+            "title": "Accessible forms",
+            "minutes": 32
+          }
+        ]
+      },
+      {
+        "id": "accessible-web-m3",
+        "title": "Testing",
+        "lessons": [
+          {
+            "id": "accessible-web-l7",
+            "title": "Screen reader basics",
+            "minutes": 40
+          },
+          {
+            "id": "accessible-web-l8",
+            "title": "Automated audits",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ux-research",
+    "title": "UX Research Essentials",
+    "category": "Design",
+    "level": "Beginner",
+    "instructor": "Marcus Chen",
+    "rating": 4.4,
+    "students": 540,
+    "durationHours": 3.1,
+    "summary": "Plan interviews, run usability tests and turn findings into decisions.",
+    "description": "Plan interviews, run usability tests and turn findings into decisions. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Research goals",
+      "Recruiting participants",
+      "Interview techniques",
+      "Usability testing"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "ux-research-m1",
+        "title": "Discovery",
+        "lessons": [
+          {
+            "id": "ux-research-l1",
+            "title": "Research goals",
+            "minutes": 22
+          },
+          {
+            "id": "ux-research-l2",
+            "title": "Recruiting participants",
+            "minutes": 28
+          },
+          {
+            "id": "ux-research-l3",
+            "title": "Interview techniques",
+            "minutes": 18
+          }
+        ]
+      },
+      {
+        "id": "ux-research-m2",
+        "title": "Evaluation",
+        "lessons": [
+          {
+            "id": "ux-research-l4",
+            "title": "Usability testing",
+            "minutes": 25
+          },
+          {
+            "id": "ux-research-l5",
+            "title": "Heuristic review",
+            "minutes": 32
+          }
+        ]
+      },
+      {
+        "id": "ux-research-m3",
+        "title": "Synthesis",
+        "lessons": [
+          {
+            "id": "ux-research-l6",
+            "title": "Affinity mapping",
+            "minutes": 40
+          },
+          {
+            "id": "ux-research-l7",
+            "title": "Presenting insights",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "python-data",
+    "title": "Python for Data Analysis",
+    "category": "Data",
+    "level": "Beginner",
+    "instructor": "Aisha Bello",
+    "rating": 4.7,
+    "students": 3120,
+    "durationHours": 3.5,
+    "summary": "Use pandas and notebooks to clean, explore and visualise real datasets.",
+    "description": "Use pandas and notebooks to clean, explore and visualise real datasets. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Notebooks",
+      "Data types",
+      "Functions",
+      "DataFrames"
+    ],
+    "featured": true,
+    "modules": [
+      {
+        "id": "python-data-m1",
+        "title": "Python basics",
+        "lessons": [
+          {
+            "id": "python-data-l1",
+            "title": "Notebooks",
+            "minutes": 28
+          },
+          {
+            "id": "python-data-l2",
+            "title": "Data types",
+            "minutes": 18
+          },
+          {
+            "id": "python-data-l3",
+            "title": "Functions",
+            "minutes": 25
+          }
+        ]
+      },
+      {
+        "id": "python-data-m2",
+        "title": "pandas",
+        "lessons": [
+          {
+            "id": "python-data-l4",
+            "title": "DataFrames",
+            "minutes": 32
+          },
+          {
+            "id": "python-data-l5",
+            "title": "Cleaning data",
+            "minutes": 40
+          },
+          {
+            "id": "python-data-l6",
+            "title": "Grouping and aggregation",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "python-data-m3",
+        "title": "Visualisation",
+        "lessons": [
+          {
+            "id": "python-data-l7",
+            "title": "Charts with matplotlib",
+            "minutes": 28
+          },
+          {
+            "id": "python-data-l8",
+            "title": "Telling a story with data",
+            "minutes": 18
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sql-mastery",
+    "title": "SQL Mastery",
+    "category": "Data",
+    "level": "Intermediate",
+    "instructor": "Tom Fitzgerald",
+    "rating": 4.5,
+    "students": 970,
+    "durationHours": 3.0,
+    "summary": "Write confident queries with joins, window functions and indexes.",
+    "description": "Write confident queries with joins, window functions and indexes. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "SELECT and filtering",
+      "Joins",
+      "Subqueries",
+      "Aggregates"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "sql-mastery-m1",
+        "title": "Querying",
+        "lessons": [
+          {
+            "id": "sql-mastery-l1",
+            "title": "SELECT and filtering",
+            "minutes": 18
+          },
+          {
+            "id": "sql-mastery-l2",
+            "title": "Joins",
+            "minutes": 25
+          },
+          {
+            "id": "sql-mastery-l3",
+            "title": "Subqueries",
+            "minutes": 32
+          }
+        ]
+      },
+      {
+        "id": "sql-mastery-m2",
+        "title": "Analytics",
+        "lessons": [
+          {
+            "id": "sql-mastery-l4",
+            "title": "Aggregates",
+            "minutes": 40
+          },
+          {
+            "id": "sql-mastery-l5",
+            "title": "Window functions",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "sql-mastery-m3",
+        "title": "Design",
+        "lessons": [
+          {
+            "id": "sql-mastery-l6",
+            "title": "Normalisation",
+            "minutes": 28
+          },
+          {
+            "id": "sql-mastery-l7",
+            "title": "Indexes and performance",
+            "minutes": 18
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "machine-learning-intro",
+    "title": "Intro to Machine Learning",
+    "category": "Data",
+    "level": "Intermediate",
+    "instructor": "Elena Petrova",
+    "rating": 4.6,
+    "students": 1580,
+    "durationHours": 3.7,
+    "summary": "Core ML ideas from regression to model evaluation, with hands-on labs.",
+    "description": "Core ML ideas from regression to model evaluation, with hands-on labs. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "What is a model",
+      "Training vs testing",
+      "Bias and variance",
+      "Linear regression"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "machine-learning-intro-m1",
+        "title": "Concepts",
+        "lessons": [
+          {
+            "id": "machine-learning-intro-l1",
+            "title": "What is a model",
+            "minutes": 25
+          },
+          {
+            "id": "machine-learning-intro-l2",
+            "title": "Training vs testing",
+            "minutes": 32
+          },
+          {
+            "id": "machine-learning-intro-l3",
+            "title": "Bias and variance",
+            "minutes": 40
+          }
+        ]
+      },
+      {
+        "id": "machine-learning-intro-m2",
+        "title": "Algorithms",
+        "lessons": [
+          {
+            "id": "machine-learning-intro-l4",
+            "title": "Linear regression",
+            "minutes": 22
+          },
+          {
+            "id": "machine-learning-intro-l5",
+            "title": "Decision trees",
+            "minutes": 28
+          },
+          {
+            "id": "machine-learning-intro-l6",
+            "title": "Clustering",
+            "minutes": 18
+          }
+        ]
+      },
+      {
+        "id": "machine-learning-intro-m3",
+        "title": "Evaluation",
+        "lessons": [
+          {
+            "id": "machine-learning-intro-l7",
+            "title": "Metrics",
+            "minutes": 25
+          },
+          {
+            "id": "machine-learning-intro-l8",
+            "title": "Avoiding overfitting",
+            "minutes": 32
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cloud-foundations",
+    "title": "Cloud Foundations",
+    "category": "Cloud & DevOps",
+    "level": "Beginner",
+    "instructor": "Raj Patel",
+    "rating": 4.3,
+    "students": 690,
+    "durationHours": 4.0,
+    "summary": "Understand compute, storage and networking in modern cloud platforms.",
+    "description": "Understand compute, storage and networking in modern cloud platforms. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Service models",
+      "Regions and availability",
+      "Pricing basics",
+      "Compute"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "cloud-foundations-m1",
+        "title": "Cloud basics",
+        "lessons": [
+          {
+            "id": "cloud-foundations-l1",
+            "title": "Service models",
+            "minutes": 32
+          },
+          {
+            "id": "cloud-foundations-l2",
+            "title": "Regions and availability",
+            "minutes": 40
+          },
+          {
+            "id": "cloud-foundations-l3",
+            "title": "Pricing basics",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "cloud-foundations-m2",
+        "title": "Core services",
+        "lessons": [
+          {
+            "id": "cloud-foundations-l4",
+            "title": "Compute",
+            "minutes": 28
+          },
+          {
+            "id": "cloud-foundations-l5",
+            "title": "Storage",
+            "minutes": 18
+          },
+          {
+            "id": "cloud-foundations-l6",
+            "title": "Networking",
+            "minutes": 25
+          }
+        ]
+      },
+      {
+        "id": "cloud-foundations-m3",
+        "title": "Security",
+        "lessons": [
+          {
+            "id": "cloud-foundations-l7",
+            "title": "Identity and access",
+            "minutes": 32
+          },
+          {
+            "id": "cloud-foundations-l8",
+            "title": "Shared responsibility",
+            "minutes": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "devops-pipelines",
+    "title": "CI/CD Pipelines",
+    "category": "Cloud & DevOps",
+    "level": "Advanced",
+    "instructor": "Hannah Schmidt",
+    "rating": 4.6,
+    "students": 410,
+    "durationHours": 3.4,
+    "summary": "Automate testing and deployment with GitHub Actions and containers.",
+    "description": "Automate testing and deployment with GitHub Actions and containers. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Version control workflows",
+      "Automated testing",
+      "GitHub Actions",
+      "Containers with Docker"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "devops-pipelines-m1",
+        "title": "CI",
+        "lessons": [
+          {
+            "id": "devops-pipelines-l1",
+            "title": "Version control workflows",
+            "minutes": 40
+          },
+          {
+            "id": "devops-pipelines-l2",
+            "title": "Automated testing",
+            "minutes": 22
+          },
+          {
+            "id": "devops-pipelines-l3",
+            "title": "GitHub Actions",
+            "minutes": 28
+          }
+        ]
+      },
+      {
+        "id": "devops-pipelines-m2",
+        "title": "CD",
+        "lessons": [
+          {
+            "id": "devops-pipelines-l4",
+            "title": "Containers with Docker",
+            "minutes": 18
+          },
+          {
+            "id": "devops-pipelines-l5",
+            "title": "Deployment strategies",
+            "minutes": 25
+          }
+        ]
+      },
+      {
+        "id": "devops-pipelines-m3",
+        "title": "Operations",
+        "lessons": [
+          {
+            "id": "devops-pipelines-l6",
+            "title": "Monitoring",
+            "minutes": 32
+          },
+          {
+            "id": "devops-pipelines-l7",
+            "title": "Incident response",
+            "minutes": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "agile-scrum",
+    "title": "Agile & Scrum in Practice",
+    "category": "Project Management",
+    "level": "Beginner",
+    "instructor": "Lucy Nguyen",
+    "rating": 4.5,
+    "students": 1830,
+    "durationHours": 3.1,
+    "summary": "Run sprints, write user stories and keep a team delivering steadily.",
+    "description": "Run sprints, write user stories and keep a team delivering steadily. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Agile values",
+      "Scrum roles",
+      "Backlog refinement",
+      "Sprint planning"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "agile-scrum-m1",
+        "title": "Agile mindset",
+        "lessons": [
+          {
+            "id": "agile-scrum-l1",
+            "title": "Agile values",
+            "minutes": 22
+          },
+          {
+            "id": "agile-scrum-l2",
+            "title": "Scrum roles",
+            "minutes": 28
+          }
+        ]
+      },
+      {
+        "id": "agile-scrum-m2",
+        "title": "Running sprints",
+        "lessons": [
+          {
+            "id": "agile-scrum-l3",
+            "title": "Backlog refinement",
+            "minutes": 18
+          },
+          {
+            "id": "agile-scrum-l4",
+            "title": "Sprint planning",
+            "minutes": 25
+          },
+          {
+            "id": "agile-scrum-l5",
+            "title": "Daily stand-ups",
+            "minutes": 32
+          }
+        ]
+      },
+      {
+        "id": "agile-scrum-m3",
+        "title": "Improving",
+        "lessons": [
+          {
+            "id": "agile-scrum-l6",
+            "title": "Reviews and retrospectives",
+            "minutes": 40
+          },
+          {
+            "id": "agile-scrum-l7",
+            "title": "Measuring flow",
+            "minutes": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cyber-security-basics",
+    "title": "Cyber Security Basics",
+    "category": "Security",
+    "level": "Beginner",
+    "instructor": "Omar Haddad",
+    "rating": 4.4,
+    "students": 760,
+    "durationHours": 3.5,
+    "summary": "Protect people and systems from common threats like phishing and malware.",
+    "description": "Protect people and systems from common threats like phishing and malware. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "Threat landscape",
+      "Phishing",
+      "Malware",
+      "Passwords and MFA"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "cyber-security-basics-m1",
+        "title": "Threats",
+        "lessons": [
+          {
+            "id": "cyber-security-basics-l1",
+            "title": "Threat landscape",
+            "minutes": 28
+          },
+          {
+            "id": "cyber-security-basics-l2",
+            "title": "Phishing",
+            "minutes": 18
+          },
+          {
+            "id": "cyber-security-basics-l3",
+            "title": "Malware",
+            "minutes": 25
+          }
+        ]
+      },
+      {
+        "id": "cyber-security-basics-m2",
+        "title": "Defence",
+        "lessons": [
+          {
+            "id": "cyber-security-basics-l4",
+            "title": "Passwords and MFA",
+            "minutes": 32
+          },
+          {
+            "id": "cyber-security-basics-l5",
+            "title": "Patching",
+            "minutes": 40
+          },
+          {
+            "id": "cyber-security-basics-l6",
+            "title": "Network security",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "cyber-security-basics-m3",
+        "title": "Response",
+        "lessons": [
+          {
+            "id": "cyber-security-basics-l7",
+            "title": "Incident handling",
+            "minutes": 28
+          },
+          {
+            "id": "cyber-security-basics-l8",
+            "title": "Security culture",
+            "minutes": 18
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "secure-web-apps",
+    "title": "Secure Web Applications",
+    "category": "Security",
+    "level": "Advanced",
+    "instructor": "Grace Kim",
+    "rating": 4.7,
+    "students": 520,
+    "durationHours": 3.5,
+    "summary": "Prevent the OWASP Top 10 in modern frontend and API code.",
+    "description": "Prevent the OWASP Top 10 in modern frontend and API code. You will work through short lessons, practical exercises and a final project you can add to your portfolio.",
+    "outcomes": [
+      "OWASP Top 10",
+      "Threat modelling",
+      "XSS prevention",
+      "CSP headers"
+    ],
+    "featured": false,
+    "modules": [
+      {
+        "id": "secure-web-apps-m1",
+        "title": "Fundamentals",
+        "lessons": [
+          {
+            "id": "secure-web-apps-l1",
+            "title": "OWASP Top 10",
+            "minutes": 18
+          },
+          {
+            "id": "secure-web-apps-l2",
+            "title": "Threat modelling",
+            "minutes": 25
+          }
+        ]
+      },
+      {
+        "id": "secure-web-apps-m2",
+        "title": "Frontend",
+        "lessons": [
+          {
+            "id": "secure-web-apps-l3",
+            "title": "XSS prevention",
+            "minutes": 32
+          },
+          {
+            "id": "secure-web-apps-l4",
+            "title": "CSP headers",
+            "minutes": 40
+          },
+          {
+            "id": "secure-web-apps-l5",
+            "title": "Secure auth flows",
+            "minutes": 22
+          }
+        ]
+      },
+      {
+        "id": "secure-web-apps-m3",
+        "title": "APIs",
+        "lessons": [
+          {
+            "id": "secure-web-apps-l6",
+            "title": "Input validation",
+            "minutes": 28
+          },
+          {
+            "id": "secure-web-apps-l7",
+            "title": "Rate limiting",
+            "minutes": 18
+          },
+          {
+            "id": "secure-web-apps-l8",
+            "title": "Secrets management",
+            "minutes": 25
+          }
+        ]
+      }
+    ]
+  }
+]
