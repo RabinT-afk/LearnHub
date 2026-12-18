@@ -1116,3 +1116,44 @@ input[type='radio'] {
   text-decoration: line-through;
   color: var(--color-text-muted);
 }
+
+
+/* Responsive enrolled course progress information */
+
+.enrolled-card__progress-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-top: 8px;
+  min-width: 0;
+}
+
+.enrolled-card__progress-info p {
+  margin: 0;
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.enrolled-card__percentage {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.enrolled-card__remaining {
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 480px) {
+  .enrolled-card__progress-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .enrolled-card__actions {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
