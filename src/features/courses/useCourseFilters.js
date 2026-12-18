@@ -1,3 +1,4 @@
+
 import { useCallback, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useDebouncedValue } from '../../hooks/useDebouncedValue';
@@ -9,6 +10,13 @@ export const SORT_OPTIONS = [
   { value: 'title', label: 'A to Z' },
 ];
 
+export const DURATION_OPTIONS = [
+  { value: 'all', label: 'All durations' },
+  { value: 'up-to-3', label: '3 hours or less' },
+  { value: '3-to-3.5', label: 'More than 3 to 3.5 hours' },
+  { value: 'over-3.5', label: 'More than 3.5 hours' },
+];
+
 const SORTERS = {
   popular: (a, b) => b.students - a.students,
   rating: (a, b) => b.rating - a.rating,
@@ -16,10 +24,22 @@ const SORTERS = {
   title: (a, b) => a.title.localeCompare(b.title),
 };
 
-/**
- * Filter state lives in the URL (?q=&category=&level=&sort=), so filtered
- * views can be bookmarked or shared and survive the browser back button.
- */
+function matchesDuration(course, duration) {
+  switch (duration) {
+    case 'up-to-3':
+      return course.durationHours <= 3;
+
+    case '3-to-3.5':
+      return course.durationHours > 3 && course.durationHours <= 3.5;
+
+    case 'over-3.5':
+      return course.durationHours > 3.5;
+
+    default:
+      return true;
+  }
+}
+
 export function useCourseFilters(courses) {
   const [params, setParams] = useSearchParams();
 
@@ -27,6 +47,7 @@ export function useCourseFilters(courses) {
     q: params.get('q') ?? '',
     category: params.get('category') ?? 'all',
     level: params.get('level') ?? 'all',
+    duration: params.get('duration') ?? 'all',
     sort: params.get('sort') ?? 'popular',
   };
 
@@ -35,8 +56,13 @@ export function useCourseFilters(courses) {
       setParams(
         (prev) => {
           const next = new URLSearchParams(prev);
-          if (!value || value === 'all' || (key === 'sort' && value === 'popular')) next.delete(key);
-          else next.set(key, value);
+
+          if (!value || value === 'all' || (key === 'sort' && value === 'popular')) {
+            next.delete(key);
+          } else {
+            next.set(key, value);
+          }
+
           return next;
         },
         { replace: true },
@@ -45,18 +71,25 @@ export function useCourseFilters(courses) {
     [setParams],
   );
 
-  const clearFilters = useCallback(() => setParams({}, { replace: true }), [setParams]);
+  const clearFilters = useCallback(
+    () => setParams({}, { replace: true }),
+    [setParams],
+  );
 
   const debouncedQuery = useDebouncedValue(filters.q, 200);
 
-  const categories = useMemo(() => [...new Set(courses.map((c) => c.category))].sort(), [courses]);
+  const categories = useMemo(
+    () => [...new Set(courses.map((c) => c.category))].sort(),
+    [courses],
+  );
 
-  // Only recomputed when the data or a filter actually changes.
   const results = useMemo(() => {
     const q = debouncedQuery.trim().toLowerCase();
+
     return courses
       .filter((c) => filters.category === 'all' || c.category === filters.category)
       .filter((c) => filters.level === 'all' || c.level === filters.level)
+      .filter((c) => matchesDuration(c, filters.duration))
       .filter(
         (c) =>
           !q ||
@@ -65,9 +98,28 @@ export function useCourseFilters(courses) {
           c.instructor.toLowerCase().includes(q),
       )
       .sort(SORTERS[filters.sort] ?? SORTERS.popular);
-  }, [courses, debouncedQuery, filters.category, filters.level, filters.sort]);
+  }, [
+    courses,
+    debouncedQuery,
+    filters.category,
+    filters.level,
+    filters.duration,
+    filters.sort,
+  ]);
 
-  const isFiltered = Boolean(filters.q || filters.category !== 'all' || filters.level !== 'all');
+  const isFiltered = Boolean(
+    filters.q ||
+    filters.category !== 'all' ||
+    filters.level !== 'all' ||
+    filters.duration !== 'all',
+  );
 
-  return { filters, setFilter, clearFilters, categories, results, isFiltered };
+  return {
+    filters,
+    setFilter,
+    clearFilters,
+    categories,
+    results,
+    isFiltered,
+  };
 }
