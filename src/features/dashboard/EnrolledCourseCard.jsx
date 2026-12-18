@@ -32,10 +32,21 @@ export const EnrolledCourseCard = memo(function EnrolledCourseCard({
       </div>
 
       <ProgressBar value={progress.percent} label={`${course.title} progress`} />
-      <p className="enrolled-card__summary">
-        {progress.completed} of {progress.total} lessons done
-        {!isComplete && ` · ${formatMinutes(progress.remainingMinutes)} left`}
-      </p>
+      <div className="enrolled-card__progress-info">
+  <p className="enrolled-card__summary">
+    {progress.completed} of {progress.total} lessons completed
+  </p>
+
+  <p className="enrolled-card__percentage">
+    {progress.percent}% complete
+  </p>
+
+  {!isComplete && (
+    <p className="enrolled-card__remaining">
+      {formatMinutes(progress.remainingMinutes)} remaining
+    </p>
+  )}
+</div>
 
       <div className="enrolled-card__actions">
         <button
