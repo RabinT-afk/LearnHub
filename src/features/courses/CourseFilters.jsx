@@ -13,7 +13,7 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
     >
       <div className="filters__search">
         <label htmlFor="course-search" className="field__label">
-          Search
+          Search courses
         </label>
         <input
           id="course-search"
@@ -21,8 +21,12 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
           className="input"
           placeholder="Course, topic or instructor"
           value={filters.q}
+          aria-describedby="course-search-help"
           onChange={(e) => onChange('q', e.target.value)}
         />
+        <small id="course-search-help">
+          Enter a course name, topic or instructor to find matching courses.
+        </small>
       </div>
 
       <div>
@@ -81,7 +85,7 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
       </div>
 
       <fieldset className="filters__levels">
-        <legend className="field__label">Level</legend>
+        <legend className="field__label">Filter by level</legend>
         <div className="chip-group">
           {LEVELS.map((level) => (
             <button
@@ -103,7 +107,7 @@ export function CourseFilters({ filters, onChange, categories, onClear, isFilter
           className="link-btn filters__clear"
           onClick={onClear}
         >
-          Clear filters
+          Clear all filters
         </button>
       )}
     </form>
